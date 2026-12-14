@@ -3,29 +3,29 @@
 class Alloy < Formula
   desc "Vendor-agnostic OpenTelemetry Collector distribution with programmable pipelines"
   homepage "https://grafana.com/docs/alloy/latest"
-  version "1.22.1"
+  version "1.23.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-darwin-arm64.zip"
-      sha256 "d5fd7e96b2968e241aa8b8aefa57ecac6b29c976f1f6f6beff03859358c34bec"
+      url "https://github.com/grafana/alloy/releases/download/v1.23.0/alloy-darwin-arm64.zip"
+      sha256 "fd6448dd8a84e2ff1a931da81de3e7bb2d9eeb2202a482f3981a9bf90f53cd75"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-darwin-amd64.zip"
-      sha256 "deca9ad7b5490e639f14af068f440876071430949e8974ff61e40f6795c1f258"
+      url "https://github.com/grafana/alloy/releases/download/v1.23.0/alloy-darwin-amd64.zip"
+      sha256 "45491355642a14508a63464764e53dbf567a6c5a16750de87636ae4e7dec1b60"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-linux-amd64.zip"
-      sha256 "e4217fa90d5030aa2a1d4ea2b4300b0a4b54f9a11f5e81f2c83e6f1c80376e57"
+      url "https://github.com/grafana/alloy/releases/download/v1.23.0/alloy-linux-amd64.zip"
+      sha256 "4f29754be839b01d336fc5cc1432a78f8e8c1dc6b827cc92d9f5adfcea5a7863"
     end
 
     if Hardware::CPU.arm?
-      url "https://github.com/grafana/alloy/releases/download/v1.22.1/alloy-linux-arm64.zip"
-      sha256 "9a04e335264053da88349aa0329b0717a6b3e8f52118b417359e6830ef8c5528"
+      url "https://github.com/grafana/alloy/releases/download/v1.23.0/alloy-linux-arm64.zip"
+      sha256 "82e611a85d32abc4976975c536e86ed9b0130d37474c760bb403f3122f039aeb"
     end
   end
 
