@@ -1,16 +1,16 @@
 class Rustanka < Formula
   desc "Rust implementation of Grafana Tanka"
   homepage "https://github.com/grafana/rustanka"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/grafana/rustanka/releases/download/v0.3.1/rustanka-darwin-arm64"
-    sha256 "e894d948aa4ecdbf3abcd13ca9a8fa837a311391b2238b7215da488770eded4a"
+    url "https://github.com/grafana/rustanka/releases/download/v0.4.0/rustanka-darwin-arm64"
+    sha256 "0faea8aae9bbf925ea56983171f08110839d4b07ab411997343c0b172cf298ac"
   end
   on_intel do
-    url "https://github.com/grafana/rustanka/releases/download/v0.3.1/rustanka-darwin-amd64"
-    sha256 "1aa20b154d07c3747c4fe5b18bd973555d6680caa6342d256a10376adc4ce550"
+    url "https://github.com/grafana/rustanka/releases/download/v0.4.0/rustanka-darwin-amd64"
+    sha256 "32f64ac4e81c3fcc5ad29df928faa2860161725499c66064c95ef5a7a00801c3"
   end
 
   depends_on :macos
