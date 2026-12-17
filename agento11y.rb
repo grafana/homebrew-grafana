@@ -1,9 +1,9 @@
 class Agento11y < Formula
   desc "CLI for the Grafana Agent Observability plugins"
   homepage "https://github.com/grafana/agento11y/tree/main/plugins/agento11y"
-  url "https://github.com/grafana/agento11y/archive/refs/tags/plugins/agento11y/v0.59.0.tar.gz"
-  version "0.59.0"
-  sha256 "ac6db074cfcce0629a3180d4bd742aacb4ffba1d6158c4f5cb9283bc595d0c71"
+  url "https://github.com/grafana/agento11y/archive/refs/tags/plugins/agento11y/v0.60.0.tar.gz"
+  version "0.60.0"
+  sha256 "7ea73e59e3852e8a75fe9078582adfb01d4b655920bc31a9ac0542c9210de25d"
   license "Apache-2.0"
   head "https://github.com/grafana/agento11y.git", branch: "main"
 
